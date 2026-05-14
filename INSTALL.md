@@ -24,25 +24,22 @@ Use this when you don't want to install another plugin first, or you're tweaking
 
 1. Build the bundle locally: `npm install && npm run build`. This produces `build/plugin.compiled.js`.
 2. In Amplenote, create a new note named **Tag Manager**.
-3. Paste **exactly** the following at the top of the note. The table must come first, then a fenced code block:
+3. **Insert a native Amplenote table at the top of the note.** Type `/table` (or use the toolbar's table button) and pick a **2-column, 4-row** table. _Do not paste a markdown table as text — Amplenote won't convert it, and the plugin parser will read the raw pipes as broken configuration keys._
+4. Fill in the table rows exactly:
 
-````md
-| | |
-|-|-|
-| name | Tag Manager |
-| description | Audit, search, and bulk-delete tags across your notes. |
-| icon | label_off |
-| instructions | Open quick-open (Cmd/Ctrl-O) and run "Tag Manager". |
+   | Left cell | Right cell |
+   |---|---|
+   | `name` | `Tag Manager` |
+   | `description` | `Audit, search, and bulk-delete tags across your notes.` |
+   | `icon` | `label_off` |
+   | `instructions` | `Open quick-open (Cmd/Ctrl-O) and run "Tag Manager".` |
 
-```js
-// paste contents of build/plugin.compiled.js below this line
-```
-````
-
-4. Open `build/plugin.compiled.js`, copy the entire file contents, and paste them inside the JS code block (replacing the placeholder comment).
-5. Watch for the **green plugin icon** at the top of the note. Red = the code block didn't compile (check the browser DevTools console for the error).
-6. Go to **Settings → Plugins**, pick **Tag Manager** from the dropdown, click **Add Plugin**.
-7. Open quick-open (`Cmd-O` / `Ctrl-O`) and run **Tag Manager**.
+   (If the table insert adds a header row, just leave it blank or label the columns "Field" / "Value" — it won't affect the plugin.)
+5. Below the table, **insert a JavaScript code block.** Type ` ``` ` then `js` and Enter, or use the toolbar's code-block option and pick `js` as the language.
+6. Open `build/plugin.compiled.js`, copy the entire file contents, and paste them inside the JS code block.
+7. Watch for the **green plugin icon** at the top of the note. Red = the code block didn't compile (check the browser DevTools console for the error).
+8. Go to **Settings → Plugins**, pick **Tag Manager** from the dropdown, click **Add Plugin**.
+9. Open quick-open (`Cmd-O` / `Ctrl-O`) and run **Tag Manager**.
 
 ---
 

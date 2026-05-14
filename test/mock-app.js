@@ -7,6 +7,7 @@ export function mockApp({ notes = [], tags = null } = {}) {
   const calls = {
     filterNotes: [],
     removeNoteTag: [],
+    addNoteTag: [],
     createNote: [],
     insertNoteContent: [],
     navigate: [],
@@ -54,6 +55,15 @@ export function mockApp({ notes = [], tags = null } = {}) {
       const before = (note.tags || []).length;
       note.tags = (note.tags || []).filter((t) => t !== tag);
       return note.tags.length < before || before === 0;
+    },
+
+    async addNoteTag({ uuid }, tag) {
+      calls.addNoteTag.push({ uuid, tag });
+      const note = notesByUUID.get(uuid);
+      if (!note) return false;
+      if (!note.tags) note.tags = [];
+      if (!note.tags.includes(tag)) note.tags.push(tag);
+      return true;
     },
 
     async createNote(name, tagsArg = []) {

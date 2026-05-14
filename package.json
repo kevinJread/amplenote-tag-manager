@@ -1,7 +1,7 @@
 {
   "name": "amplenote-tag-manager",
-  "version": "0.1.0",
-  "description": "Amplenote plugin to audit, search, and bulk-delete tags — useful for cleaning up imports from Apple Notes, Evernote, etc.",
+  "version": "0.4.0",
+  "description": "Amplenote plugin to audit, search, merge, and bulk-delete tags. Built for cleaning up imports from Apple Notes, Evernote, etc., and for ongoing tag hygiene.",
   "type": "module",
   "main": "lib/plugin.js",
   "scripts": {
@@ -13,7 +13,9 @@
     "amplenote",
     "amplenote-plugin",
     "tags",
-    "cleanup"
+    "cleanup",
+    "merge",
+    "import"
   ],
   "license": "MIT",
   "devDependencies": {
