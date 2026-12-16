@@ -4,6 +4,13 @@ An Amplenote plugin to audit, search, merge, and bulk-delete tags. Built for the
 
 The plugin opens as a full-screen embed inside Amplenote, so it works on desktop, web, and mobile.
 
+## Did we do something special?
+
+From green tea to dirty chais; we're a weird bunch. A donation to our coffee club is always welcome.
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=coact&button_colour=BD5FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00)](https://www.buymeacoffee.com/coact)
+
+
 ## Features
 
 **Audit**
